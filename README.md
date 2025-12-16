@@ -41,21 +41,21 @@
 
 📁 Структура проекта
 
-src
-├── main
-│   ├── kotlin
-│   │   └── com
-│   │       └── example
-│   │           └── Kotlin_Web
-│   │               ├── controller
-│   │               ├── model
-│   │               ├── repository
-│   │               ├── service
-│   │               └── DemoApplication.kt
-│   └── resources
-│       ├── application.yml
-│       └── templates
-│           └── index.html
+### Структура проекта
+
+- `src/` — Папка с исходным кодом.
+  - `main/`
+    - `kotlin/` — Папка с Kotlin-кодом.
+      - `com/example/Kotlin_Web/` — Основной пакет приложения.
+        - `controller/` — Папка с контроллерами.
+        - `model/` — Папка с сущностями (Student, Hobby).
+        - `repository/` — Папка с репозиториями.
+        - `service/` — Папка с бизнес-логикой.
+        - `DemoApplication.kt` — Главный класс приложения.
+    - `resources/` — Папка с ресурсами.
+      - `application.yml` — Файл конфигурации Spring Boot.
+      - `templates/` — Папка с Thymeleaf-шаблонами.
+        - `index.html` — Главная веб-страница.
 
 🌐 Возможности
 - Добавление студентов и их хобби.
