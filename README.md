@@ -28,7 +28,7 @@
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com/ВАШ_ЛОГИН/ИМЯ_РЕПОЗИТОРИЯ.git
+   git clone https://github.com/hznqq1/Kotlin_Web.git
 
 2. Откройте проект в IntelliJ IDEA.
 3. Дождитесь синхронизации Gradle.
